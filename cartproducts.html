@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/cartproducts.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>progect4 js</title>
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg  bg-body-tertiary">
+            <div class="container-fluid">
+                <!-- <a class="navbar-brand" href="#">Navbar</a> -->
+                <!-- <div class="container"> -->
+                    <a class="navbar-brand" href="index.html">
+                    <img src="images/beauty-cosmetics-icon-set_53876-64080.jpg" alt="logo" style="object-fit: cover;" width="100" height="70">
+                    </a>
+                <!-- </div> *************************** -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    
+                    
+                </ul>
+                <div class="user-info text-capitalize mx-3" style="display: none; width: 80px;"></div>
+                <!-- <div class="cart-icon my-4 my-md-0  me-3" style="width:50px ;">
+                    <a href="#"  ><i class="fa-solid fa-cart-shopping"></i> </a>
+                    <p class="product-added-num" style="display: none;" >0</p>
+                    <div class="selected-products d-none" >
+                        <div></div>
+                        <a class="btn btn-success">View all product</a>
+                    </div>
+                </div> -->
+                <form class="d-flex " id="btns" >
+                    <a href="login.html" class="btn btn-outline-primary me-2" >Login</a>                                      
+                    <a href="register.html" class="btn btn-outline-primary" >Register</a>
+                </form>
+                    <a href="register.html" class="btn btn-outline-primary me-5" style="display: none;" id="log-out">Log Out</a>
+                </div>
+            </div>
+            </nav>
+            <!-- ****************************************************** -->
+             
+    </header>
+    <section>
+        <h2 class="text-center my-5">Cart products</h2>
+        <div class="title-line"></div>
+        <div class="container">
+            
+            <div class="row row-cols-1 row-cols-md-3  g-5 my-4 products-parent"></div>
+
+            <div class="price-div my-4">
+                <h2 class="text-center total-price ">Total price : </h2>
+            </div>
+        </div>
+        <div class="my-4 border-top"></div>
+
+        <div class="container">
+            
+            <h2 class="text-center my-5">Favorite Products</h2>
+            <div class="title-line"></div>
+
+            <div class="row row-cols-1 row-cols-md-3  g-5 my-4 products-fav-parent"></div>
+
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+    <script src="js/cartproducts.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <!-- <script src="js/script.js"></script> -->
+</body>
+</html>

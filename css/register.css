@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#userinfo{
+    width: 180px !important;
+    margin-right: 50px !important;
+}
+body{
+    background-image:url(../images/makeup-brushes-ray-light.jpg) ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    /* background-position: bottom; */
+}
+.parent h1{
+    color:  #0d6efd !important;
+}
+.container{
+    width: 900px;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top:50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.parent{
+    width: 1000px;
+    background-color: rgba(255, 255, 255,.2);
+    backdrop-filter: blur(10px);
+    padding: 50px;
+}
+.parent input{
+    color: white;
+    border: none;
+    border-bottom: .5px solid white;
+    border-radius: 10px 10px 0 0;
+    background-color: transparent;
+}
+.parent input::placeholder{
+    color: white;
+    
+}
+.parent input:focus{
+    color: white;
+    box-shadow: none;
+    background-color: rgba(255, 255, 255,.1);
+    border-color: #0d6efd !important;
+}
+.parent .btn{
+    background: linear-gradient(to right, #b9d5ff, #3d8bfd);
+    color: white;
+    font-weight: 600;
+    border: none;
+    transition: 1s;
+}
+.parent .btn:hover{
+    color: white;
+    /* opacity: .9; */
+}
+
+.link{
+    color: #0d6efd !important;
+}
+.link:hover{
+    text-decoration: underline !important;
+}

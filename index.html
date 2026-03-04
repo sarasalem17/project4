@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>progect4 js</title>
+</head>
+<body>
+    <header class="position-fixed w-100 top-0  " style="z-index: 100;">
+        <nav class="navbar  navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <!-- <a class="navbar-brand" href="#">Navbar</a> -->
+                <!-- <div class="container"> -->
+                    <a class="navbar-brand" href="index.html">
+                    <img src="images/beauty-cosmetics-icon-set_53876-64080.jpg" alt="logo" style="object-fit: cover;" width="100" height="70">
+                    </a>
+                <!-- </div> *************************** -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    
+                    
+                </ul>
+                <div class="user-info text-capitalize mx-3" style="display: none; width: 80px;"></div>
+                <div class="cart-icon my-4 my-md-0  me-3" style="display: none; width:50px ;">
+                    <a  class=""><i class="fa-solid fa-cart-shopping"></i> </a>
+                    <p class="product-added-num" style="display: none;">0</p>
+                    <div class="selected-products " style="display: none;">
+                        <div class=""></div>
+                        <a href="cartproducts.html" class="text-light bg-primary py-2 ">View all product</a>
+                    </div>
+                </div>
+                <form class="d-flex " id="btns" >
+                    <a href="login.html" class="btn btn-outline-primary me-2" >Login</a>                                      
+                    <a href="register.html" class="btn btn-outline-primary me-4" >Register</a>
+                </form>
+                    <a href="login.html" class="btn btn-outline-primary me-4" style="display: none;" id="log-out">Log Out</a>
+                </div>
+            </div>
+            </nav>
+            <!-- ****************************************************** -->
+             
+    </header>
+    <main>
+
+    </main>
+    <section class="sec1">
+        <div class="container my-4 " style="margin-top: 150px !important;">
+            <form action="">
+                <div class="row g-3">
+                    <div class="col-sm">
+                        <select class="form-select" id="select-bar" aria-label="Default select example">
+                            <option value="1" selected>Product name</option>
+                            <option value="2">Brand name</option>                                    
+                        </select>
+                    </div>
+                    <div class="col-sm-7">
+                        <input type="search" id="search-bar" class="form-control" placeholder="Search" aria-label="Search">
+                    </div>
+                    <div class="col-sm ">
+                        <a  class="w-100 btn btn-primary">Search</a>
+                    </div>
+                    </div>
+            </form>
+        </div>
+                            <!-- *************************** -->
+            <!-- <div class="row row-cols-1 row-cols-md-4 justify-content-center g-5 my-4 products" >
+                
+                
+            </div> -->
+            <div class="container">
+                <div class="row row-cols-1 row-cols-md-3  g-4 my-4 products">
+                </div>
+                
+            </div>
+        </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

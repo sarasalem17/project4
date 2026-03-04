@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/register.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+    <div class="container">
+        <div class="parent border rounded">
+            <h1 class="text-center text-light mb-5">Sign Up</h1>
+            <form action="" autocomplete="on">
+                <div class="row">
+                    <div class="col">
+                        <input type="text" class="form-control" placeholder="First name" aria-label="First name" required name="givin-name" autocomplete="given-name" id="givin-name">
+                    </div>
+                    <div class="col">
+                        <input type="text" class="form-control" placeholder="Last name" aria-label="Last name" required name="family-name" autocomplete="family-name" id="family-name">
+                    </div>
+                </div>
+                <div class="col-12">
+                    
+                    <input type="email" class="form-control my-4" required name="email" autocomplete="email" id="email" placeholder="Email">
+                </div>
+                <div class="col-12">
+                    
+                    <input type="password" class="form-control" required name="password" autocomplete="off" id="password" placeholder="Password">
+                </div>
+                <div class="col-12 w-100">               
+                    <button class="btn mt-5 d-block w-100"  type="submit" id="sign-up"  role="button">Sign Up</button>
+                </div>
+                <p class="my-4 text-light ">Have an account ? <a href="login.html" class="text-decoration-none link">Log in</a></p>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/register.js"></script>
+</body>
+</html>
